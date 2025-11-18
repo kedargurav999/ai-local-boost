@@ -1,0 +1,53 @@
+
+/* css/style.css - AI Local Boost
+   Light + dark theme with toggle, responsive, Bootstrap-based.
+   Author: AI Local Boost Kit
+*/
+:root{
+  --bg:#fafafa;
+  --card:#ffffff;
+  --text:#222222;
+  --muted:#6b6b6b;
+  --accent:#ff6b35;
+  --dark:#0e0e0e;
+}
+
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.5}
+.site-header{background:linear-gradient(90deg,var(--dark),#111);color:white;padding:4rem 0 3rem}
+.site-header h1{font-family:Poppins, Inter, sans-serif;font-size:2.5rem;margin-bottom:.25rem}
+.site-header p{opacity:.95}
+
+.navbar-brand img{filter:brightness(1);}
+
+.card{border-radius:12px}
+.price-number{font-weight:700;font-size:1.15rem;color:var(--accent)}
+
+.bg-light{background:#fbfbfb}
+
+.btn-primary{background:var(--accent);border:0}
+.btn-primary:hover{filter:brightness(.95)}
+
+.sticky-bottom-cta{
+  position:fixed;left:16px;right:16px;bottom:16px;z-index:999;
+  display:flex;justify-content:center;
+}
+
+/* Floating WhatsApp button */
+#whatsappFloat{position:fixed;right:18px;bottom:18px;z-index:9999;border-radius:999px;padding:14px 16px;background:#25D366;color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.18);font-weight:700}
+
+/* Responsive helpers */
+@media (max-width:767px){
+  .site-header h1{font-size:1.7rem}
+  .site-header p{font-size:0.95rem}
+}
+
+/* Dark theme */
+body.dark{
+  --bg:#0b0b0b;
+  --card:#0f0f0f;
+  --text:#eaeaea;
+  --muted:#9a9a9a;
+  background:var(--bg);
+}
+body.dark .card{background:var(--card)}
